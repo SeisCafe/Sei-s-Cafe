@@ -1,0 +1,111 @@
+:root{
+    --primary:#6F4E37;
+    --secondary:#A67B5B;
+    --accent:#D4A056;
+    --dark:#2B1E16;
+    --light:#F8F5F2;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:var(--light);
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--dark);
+    padding:20px 8%;
+}
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:700;
+}
+nav ul{
+    display:flex;
+    list-style:none;
+}
+nav li{
+    margin-left:30px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+nav a:hover,
+.active{
+    color:var(--accent);
+}
+.banner{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(rgba(43,30,22,.75),
+    rgba(43,30,22,.75)),
+    url("images/gallery-bg.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+.banner h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+.banner p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+.gallery{
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+.image{
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+.image img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    transition:.5s;
+}
+.image:hover img{
+    transform:scale(1.1);
+}
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+@media(max-width:768px){
+.banner h1{
+font-size:40px;
+}
+nav{
+flex-direction:column;
+}
+nav ul{
+margin-top:15px;
+}
+}
+
+body{
+    background:
+        linear-gradient(rgba(248,245,242,.85), rgba(248,245,242,.85)),
+        url("ChatGPT\ Image\ Jul\ 14\,\ 2026\,\ 10_36_03\ AM.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
